@@ -2,14 +2,12 @@
 
 <a href="https://heartcoded.co.za">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HeartCoded-Innovations/.github/main/profile/logo-dark.svg">
-    <img src="https://raw.githubusercontent.com/HeartCoded-Innovations/.github/main/profile/logo-light.svg" alt="Heartcoded" width="420">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HeartCoded-Innovations/.github/main/profile/banner-dark.png">
+    <img src="https://raw.githubusercontent.com/HeartCoded-Innovations/.github/main/profile/banner-light.png" alt="Heartcoded. Code built with purpose. And memory." width="100%">
   </picture>
 </a>
 
 <br>
-
-### Code built with purpose. **And memory.**
 
 Skill and soul in every line of code, every design choice and every project we touch.<br>
 A small, senior software team in Johannesburg, South Africa.
