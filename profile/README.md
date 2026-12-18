@@ -68,6 +68,15 @@ A small, senior software team in Johannesburg, South Africa.
 
 **Have something you want to build?** [Book a free consultation →](https://heartcoded.co.za/contact)
 
+<br>
+
+<a href="https://heartcoded.co.za/contact">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HeartCoded-Innovations/.github/main/profile/footer-dark.png">
+    <img src="https://raw.githubusercontent.com/HeartCoded-Innovations/.github/main/profile/footer-light.png" alt="The Heartcoded crew" width="100%">
+  </picture>
+</a>
+
 <sub>Made with ❤️ in Johannesburg</sub>
 
 </div>
